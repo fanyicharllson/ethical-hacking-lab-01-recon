@@ -408,4 +408,4 @@ The goal is to **understand the systems and identify their exposure** before any
 | CIDR /24 | network size: 254 usable addresses |
 | NAT | Network Address Translation |
 
-*Author: Fanyi Charllson, Software Engineering, ICT University.*
+*Author: Fanyi Charllson, Software Engineering, ICT University. Lab run and write-up done with the help of Claude (Anthropic).*
